@@ -1,6 +1,6 @@
 # Haiklu
 
-A new haiku every day with one word missing. Four guesses, each scored 1 to 100 for how close it comes.
+A new haiku every day with one word missing. Five guesses, each scored 1 to 100 for how close it comes.
 Live at https://haiklu.vercel.app. A static site with no build step: Vercel serves the repo as-is.
 
 ## Where the game comes from
